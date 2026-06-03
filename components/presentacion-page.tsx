@@ -1,5 +1,7 @@
 "use client"
 
+import Image from "next/image"
+
 import { motion } from "framer-motion"
 import { MapPin, Mail, Phone, Calendar, Briefcase, Heart, Book, GraduationCap, Guitar, Sparkles, Users } from "lucide-react"
 import { Card } from "@/components/ui/card"
@@ -33,9 +35,15 @@ export function PresentacionPage() {
           className="mb-16"
         >
           <div className="flex flex-col lg:flex-row gap-8 items-center lg:items-start">
-            {/* Profile Image */}
-            <div className="w-48 h-48 rounded-2xl bg-gradient-to-br from-primary to-accent flex items-center justify-center text-primary-foreground text-6xl font-bold shadow-xl shrink-0">
-              MT
+
+            <div className="relative w-48 h-48 rounded-2xl overflow-hidden shadow-xl shrink-0">
+              <Image
+                src="/images/profile.jpg"
+                alt="Martin David Tax Gutiérrez"
+                fill
+                className="object-cover"
+                priority
+              />
             </div>
 
             {/* Basic Info */}

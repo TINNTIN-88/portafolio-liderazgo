@@ -1,6 +1,7 @@
 "use client"
 
 export const dynamic = "force-dynamic"
+import Image from "next/image"
 
 import { useState, useEffect } from "react"
 import { useSearchParams } from "next/navigation"
@@ -374,7 +375,12 @@ export function GaleriaPage() {
               >
                 {/* Header with image placeholder */}
                 <div className="aspect-video bg-gradient-to-br from-primary/30 via-accent/30 to-primary/20 flex items-center justify-center relative">
-                  <Sparkles className="h-20 w-20 text-primary/50" />
+                  <Image
+                    src={selectedEvidence.image}
+                    alt={selectedEvidence.title}
+                    fill
+                    className="object-cover"
+                  />
                   <Button
                     variant="ghost"
                     size="icon"

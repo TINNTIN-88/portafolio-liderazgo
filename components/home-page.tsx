@@ -1,5 +1,7 @@
 "use client"
 
+import Image from "next/image"
+
 import { motion } from "framer-motion"
 import Link from "next/link"
 import { ArrowRight, BookOpen, Users, Award, FileText, MessageSquare, Star, Sparkles } from "lucide-react"
@@ -79,12 +81,19 @@ export function HomePage() {
             className="text-center max-w-3xl mx-auto"
           >
             {/* Profile Image Placeholder */}
-            <motion.div
-              initial={{ scale: 0.8, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              transition={{ delay: 0.2, duration: 0.5 }}
-              className="w-24 h-24 mx-auto mb-6 rounded-full bg-gradient-to-br from-primary via-accent to-primary flex items-center justify-center text-primary-foreground text-3xl font-bold shadow-xl ring-4 ring-background"
-            >
+           <motion.div
+            initial={{ scale: 0.8, opacity: 0 }}
+            animate={{ scale: 1, opacity: 1 }}
+            transition={{ delay: 0.2, duration: 0.5 }}
+            className="relative w-24 h-24 mx-auto mb-6 rounded-full overflow-hidden shadow-xl ring-4 ring-background"
+          >
+            <Image
+              src="/images/profile.jpg"
+              alt="Martin Tax"
+              fill
+              className="object-cover"
+              priority
+            />
               MT
             </motion.div>
 

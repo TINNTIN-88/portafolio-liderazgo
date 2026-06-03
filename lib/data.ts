@@ -1,5 +1,5 @@
 export const studentData = {
-  name: "Martin Tax",
+  name: "Martin David Tax Gutierrez",
   university: "Universidad del Valle Altiplano",
   career: "Licenciatura en Informática",
   email: "davidtax57@gmail.com",
@@ -67,19 +67,19 @@ export const featuredActivities = [
     id: "autocoaching-proposito",
     title: "Autocoaching – Mi Propósito",
     description: "Actividad de reflexión personal para descubrir y definir mi propósito de vida y metas personales.",
-    image: "/placeholder-autocoaching.jpg",
+    image: "/images/autocoaching.jpg",
   },
   {
     id: "tomando-riendas",
     title: "Tomando las Riendas",
     description: "Análisis del liderazgo de Jürgen Klinsmann y su impacto en la gestión del cambio.",
-    image: "/placeholder-riendas.jpg",
+    image: "/images/kman.jpg",
   },
   {
     id: "tipos-lider",
     title: "Tipos de Líderes",
     description: "Estudio comparativo de los diferentes estilos de liderazgo: autocrático, democrático, liberal, transformacional y transaccional.",
-    image: "/placeholder-lider.jpg",
+    image: "/images/tipos-lideres.png",
   },
 ]
 
@@ -90,6 +90,7 @@ export const evidenceGallery = [
     title: "Autocoaching – Mi Propósito",
     category: "Reflexión Personal",
     type: "documento",
+    image: "/images/autocoaching.jpg",
     description: "La actividad \"Autocoaching – Mi Propósito\" consistió en un ejercicio de reflexión personal orientado a identificar metas, aspiraciones y compromisos relacionados con mi desarrollo personal y profesional. A través de preguntas guiadas, analicé qué deseo alcanzar en el futuro, qué aspectos debo mejorar y cuáles serán las acciones necesarias para convertirme en la persona que aspiro ser.",
     date: "2026-03-15",
     objectives: [
@@ -108,6 +109,7 @@ export const evidenceGallery = [
     title: "Tomando las Riendas",
     category: "Análisis de Caso",
     type: "presentacion",
+    image: "/images/kman.jpg",
     description: "Esta actividad consistió en el análisis del liderazgo ejercido por Jürgen Klinsmann durante el proceso de transformación de la selección alemana de fútbol entre los años 2004 y 2006.",
     date: "2026-04-10",
     objectives: [
@@ -126,6 +128,7 @@ export const evidenceGallery = [
     title: "Tipos de Líderes",
     category: "Investigación",
     type: "presentacion",
+    image: "/images/tipos-lideres.jpg",
     description: "La actividad \"Tipos de Líderes\" consistió en investigar y analizar diferentes estilos de liderazgo: autocrático, democrático, liberal, transformacional y transaccional.",
     date: "2026-05-20",
     objectives: [
