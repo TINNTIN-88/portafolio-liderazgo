@@ -1,4 +1,5 @@
 import { Metadata } from "next"
+import { Suspense } from "react"
 import { GaleriaPage } from "@/components/galeria-page"
 
 export const metadata: Metadata = {
@@ -7,5 +8,9 @@ export const metadata: Metadata = {
 }
 
 export default function Page() {
-  return <GaleriaPage />
+  return (
+    <Suspense fallback={<div>Cargando galería...</div>}>
+      <GaleriaPage />
+    </Suspense>
+  )
 }
